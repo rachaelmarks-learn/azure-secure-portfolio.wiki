@@ -1,3 +1,5 @@
+The process and mechanisms behind Identiy in Microsoft Entra ID
+
 **## 1) Zero Trust**
 - Verify Explicitly
 - Use least Privilege
@@ -15,5 +17,11 @@
 - Verifiable Credentials : Administer - Credentials
 - Decentralize Providers : Audit-Report
 
+**## 4) Usage **
+- Access Data and Applications
+- Secure - Cryptography
+- Dollars - Licenses
 
+**## 5) Maintain**
+- Protect - Detect - Respond
 
